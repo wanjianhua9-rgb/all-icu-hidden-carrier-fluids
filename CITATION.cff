@@ -3,9 +3,19 @@ message: "If you use this code, please cite the accompanying manuscript."
 title: "Hidden medication-carrier fluids across all critically ill adults: dual-database analysis code (MIMIC-IV & eICU-CRD)"
 type: software
 license: MIT
+repository-code: "https://github.com/wanjianhua9-rgb/all-icu-hidden-carrier-fluids"
+notes: "Yingqing Xie, Jiabao Jin and Yaoyang Zhu contributed equally to this work. Jianhua Wan is the corresponding author."
 authors:
-  - family-names: "[Senior Author Last Name]"
-    given-names: "[Senior Author First Name]"
+  - family-names: "Xie"
+    given-names: "Yingqing"
+  - family-names: "Jin"
+    given-names: "Jiabao"
+  - family-names: "Zhu"
+    given-names: "Yaoyang"
+  - family-names: "Xia"
+    given-names: "Liang"
+  - family-names: "Wan"
+    given-names: "Jianhua"
 keywords:
   - fluid creep
   - medication-carrier fluids

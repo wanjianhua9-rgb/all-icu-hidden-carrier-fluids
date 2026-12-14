@@ -367,9 +367,10 @@ rt.bold = True; rt.font.size = Pt(15); rt.font.color.rgb = CC_RGB
 for k, v in [
     ("Article type", "Research"),
     ("Short running title", "Hidden medication-carrier fluids across all critically ill adults"),
-    ("Authors", "[First Author Full Name, MD/PhD]^1, [Second Author Full Name, MD/PhD]^1, [Senior Author Full Name, MD/PhD]^1*"),
-    ("Institutional addresses", "^1[Department of Critical Care Medicine, Hospital / University Name, Street Address, City, Postal Code, Country]"),
-    ("Corresponding author", "[Senior Author Full Name, MD/PhD]; Email: [corresponding.author@institution.edu]; ORCID: [0000-0000-0000-0000]"),
+    ("Authors", "Yingqing Xie^1,†, MD; Jiabao Jin^2,†, MD; Yaoyang Zhu^2,†, MD; Liang Xia^1, MD; Jianhua Wan^1,*, MD"),
+    ("Institutional addresses", "^1[Institution 1: Department of Critical Care Medicine, Hospital / University, Street Address, City, Postal Code, Country]; ^2[Institution 2: Department of Critical Care Medicine, Hospital / University, Street Address, City, Postal Code, Country]"),
+    ("Corresponding author", "Jianhua Wan, MD; Email: [corresponding.author@institution.edu]; ORCID: [0000-0000-0000-0000]"),
+    ("Author notes", "† Yingqing Xie, Jiabao Jin and Yaoyang Zhu contributed equally to this work. * Corresponding author."),
     ("Word counts", f"Structured Abstract: {abs_words} words (limit ≤350 words); Main Text (Background to Conclusions): {main_body_words:,} words"),
     ("Display items", "2 Tables, 4 Main Figures (plus 1 Graphical Abstract and Additional file 1 with 8 Supplementary Tables and 1 Supplementary Figure)"),
     ("Reporting guideline", "RECORD / STROBE checklist completed (Additional file 1: Table S8 and standalone checklist)"),
@@ -392,9 +393,9 @@ rt = pt.add_run(TITLE)
 rt.bold = True; rt.font.size = Pt(14.5); rt.font.color.rgb = CC_RGB
 
 for line in [
-    "Authors: [First Author Full Name]^1, [Second Author Full Name]^1, [Senior Author Full Name]^1*",
-    "Affiliations: ^1[Department of Critical Care Medicine, Institution Name, City, Country]",
-    "Corresponding author: [Senior Author Full Name], Email: [corresponding.author@institution.edu]",
+    "Authors: Yingqing Xie^1,†, MD; Jiabao Jin^2,†, MD; Yaoyang Zhu^2,†, MD; Liang Xia^1, MD; Jianhua Wan^1,*, MD",
+    "Affiliations: ^1[Institution 1: Department of Critical Care Medicine, City, Country]; ^2[Institution 2: Department of Critical Care Medicine, City, Country]. † Equal contribution; * Corresponding author.",
+    "Corresponding author: Jianhua Wan, MD; Email: [corresponding.author@institution.edu]",
     f"Article type: Research | Abstract: {abs_words} words | Main text: {main_body_words:,} words | 2 Tables, 4 Figures",
 ]:
     p = doc.add_paragraph(line)
@@ -447,7 +448,7 @@ decls = [
     ("Availability of data and materials", "The datasets analysed during the current study are publicly available to credentialed researchers via PhysioNet: MIMIC-IV v3.1 (https://doi.org/10.13026/kpb9-mt58) and eICU-CRD v2.0 (https://doi.org/10.13026/C2WM1R). All statistical analysis code and aggregate summary tables are available from the corresponding author and included in the study code archive."),
     ("Competing interests", "[The authors declare that they have no competing interests.]"),
     ("Funding", "[Specify funding agencies and grant numbers, or state 'This study received no external funding.']"),
-    ("Authors' contributions", "[Initials] conceived the study, curated the datasets, performed statistical modelling, and drafted the manuscript. [Initials] contributed to methodological design, clinical interpretation, and critical revision. All authors read and approved the final manuscript."),
+    ("Authors' contributions", "YX, JJ and YZ conceived the study, curated the datasets, performed statistical modelling, and drafted the manuscript. LX and JW contributed to methodological design, clinical interpretation, and critical revision. All authors read and approved the final manuscript."),
     ("Acknowledgements", "[Acknowledgements placeholder.]"),
     ("Authors' information", "[Optional: Author qualifications, affiliations, or ORCID identifiers.]"),
 ]
@@ -566,9 +567,9 @@ cl_paras = [
     "Thank you for considering our work for Critical Care. We look forward to your editorial evaluation.",
     "",
     "Sincerely,",
-    "[Corresponding Author Full Name, MD/PhD]",
+    "Jianhua Wan, MD",
     "[Title, Department of Critical Care Medicine]",
-    "[Institution Name, City, Country]",
+    "[Institution 1: Hospital / University, City, Country]",
     "[Email: corresponding.author@institution.edu]",
 ]
 for para in cl_paras:
