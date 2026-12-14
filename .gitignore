@@ -1,0 +1,27 @@
+# Patient-level / PhysioNet restricted data (NEVER commit)
+data/
+*.csv.gz
+*.pkl
+*.pkl.gz
+*.parquet
+*.feather
+*.h5
+*.sqlite
+*.db
+
+# Generated Word/PDF submission drafts & large TIFFs
+results/submission_docs/
+results/code_snapshot/
+results/tables_snapshot/
+results/figures/*.tiff
+results/figures/*.pdf
+results/figures/*.svg
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+._*
+.ipynb_checkpoints/

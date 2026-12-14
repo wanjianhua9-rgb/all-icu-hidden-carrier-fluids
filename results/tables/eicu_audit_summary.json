@@ -1,0 +1,19 @@
+{
+  "total_ge48h_stays": 62973,
+  "total_hospitals": 205,
+  "positive_io_stays": 35919,
+  "positive_io_pct": 57.03873088466486,
+  "generic_medication_stays": 9653,
+  "generic_ivpb_stays": 5769,
+  "named_antibiotic_stays": 3098,
+  "quantified_48h_cohort_n": 10948,
+  "quantified_48h_hospitals": 67,
+  "quantified_48h_hosp_deaths": 1433,
+  "quantified_48h_hosp_death_pct": 13.089148702959443,
+  "quantified_48h_icu_deaths": 853,
+  "quantified_48h_icu_death_pct": 7.791377420533431,
+  "quantified_48h_prolonged_icu_n": 2007,
+  "quantified_48h_prolonged_icu_pct": 19.88112927191679,
+  "all_value_med_iqr": "560 (225\u20131337)",
+  "strict_value_med_iqr": "500 (200\u20131234)"
+}
