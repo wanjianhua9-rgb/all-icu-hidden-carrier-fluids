@@ -367,8 +367,8 @@ rt.bold = True; rt.font.size = Pt(15); rt.font.color.rgb = CC_RGB
 for k, v in [
     ("Article type", "Research"),
     ("Short running title", "Hidden medication-carrier fluids across all critically ill adults"),
-    ("Authors", "Yingqing Xie^1,†, MD; Jiabao Jin^2,†, MD; Yaoyang Zhu^2,†, MD; Liang Xia^1, MD; Jianhua Wan^1,*, MD"),
-    ("Institutional addresses", "^1[Institution 1: Department of Critical Care Medicine, Hospital / University, Street Address, City, Postal Code, Country]; ^2[Institution 2: Department of Critical Care Medicine, Hospital / University, Street Address, City, Postal Code, Country]"),
+    ("Authors", "Yingqing Xie^1,†, MD; Jiabao Jin^2,†, MD; Yaoyang Zhu^2,†, MD; Shixuan Xiong^1, MD; Junmin Yang^1, MD; Liang Xia^1, MD; Jianhua Wan^1,*, MD"),
+    ("Institutional addresses", "^1Department of Gastroenterology, Jiangxi Provincial Key Laboratory of Digestive Diseases, Jiangxi Clinical Research Center for Gastroenterology, Digestive Disease Hospital, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China; ^2First Clinical Medical College, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China"),
     ("Corresponding author", "Jianhua Wan, MD; Email: [corresponding.author@institution.edu]; ORCID: [0000-0000-0000-0000]"),
     ("Author notes", "† Yingqing Xie, Jiabao Jin and Yaoyang Zhu contributed equally to this work. * Corresponding author."),
     ("Word counts", f"Structured Abstract: {abs_words} words (limit ≤350 words); Main Text (Background to Conclusions): {main_body_words:,} words"),
@@ -393,8 +393,8 @@ rt = pt.add_run(TITLE)
 rt.bold = True; rt.font.size = Pt(14.5); rt.font.color.rgb = CC_RGB
 
 for line in [
-    "Authors: Yingqing Xie^1,†, MD; Jiabao Jin^2,†, MD; Yaoyang Zhu^2,†, MD; Liang Xia^1, MD; Jianhua Wan^1,*, MD",
-    "Affiliations: ^1[Institution 1: Department of Critical Care Medicine, City, Country]; ^2[Institution 2: Department of Critical Care Medicine, City, Country]. † Equal contribution; * Corresponding author.",
+    "Authors: Yingqing Xie^1,†, MD; Jiabao Jin^2,†, MD; Yaoyang Zhu^2,†, MD; Shixuan Xiong^1, MD; Junmin Yang^1, MD; Liang Xia^1, MD; Jianhua Wan^1,*, MD",
+    "Affiliations: ^1Department of Gastroenterology, Jiangxi Provincial Key Laboratory of Digestive Diseases, Jiangxi Clinical Research Center for Gastroenterology, Digestive Disease Hospital, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China; ^2First Clinical Medical College, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China. † Equal contribution; * Corresponding author.",
     "Corresponding author: Jianhua Wan, MD; Email: [corresponding.author@institution.edu]",
     f"Article type: Research | Abstract: {abs_words} words | Main text: {main_body_words:,} words | 2 Tables, 4 Figures",
 ]:
@@ -448,7 +448,7 @@ decls = [
     ("Availability of data and materials", "The datasets analysed during the current study are publicly available to credentialed researchers via PhysioNet: MIMIC-IV v3.1 (https://doi.org/10.13026/kpb9-mt58) and eICU-CRD v2.0 (https://doi.org/10.13026/C2WM1R). All statistical analysis code and aggregate summary tables are available from the corresponding author and included in the study code archive."),
     ("Competing interests", "[The authors declare that they have no competing interests.]"),
     ("Funding", "[Specify funding agencies and grant numbers, or state 'This study received no external funding.']"),
-    ("Authors' contributions", "YX, JJ and YZ conceived the study, curated the datasets, performed statistical modelling, and drafted the manuscript. LX and JW contributed to methodological design, clinical interpretation, and critical revision. All authors read and approved the final manuscript."),
+    ("Authors' contributions", "YX, JJ and YZ conceived the study, curated the datasets, performed statistical modelling, and drafted the manuscript. SX and JMY contributed to data curation and clinical interpretation. LX and JW contributed to methodological design, clinical interpretation, and critical revision. All authors read and approved the final manuscript."),
     ("Acknowledgements", "[Acknowledgements placeholder.]"),
     ("Authors' information", "[Optional: Author qualifications, affiliations, or ORCID identifiers.]"),
 ]
@@ -568,8 +568,8 @@ cl_paras = [
     "",
     "Sincerely,",
     "Jianhua Wan, MD",
-    "[Title, Department of Critical Care Medicine]",
-    "[Institution 1: Hospital / University, City, Country]",
+    "Department of Gastroenterology, Digestive Disease Hospital",
+    "The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China",
     "[Email: corresponding.author@institution.edu]",
 ]
 for para in cl_paras:

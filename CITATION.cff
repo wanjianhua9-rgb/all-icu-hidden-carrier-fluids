@@ -8,14 +8,25 @@ notes: "Yingqing Xie, Jiabao Jin and Yaoyang Zhu contributed equally to this wor
 authors:
   - family-names: "Xie"
     given-names: "Yingqing"
+    affiliation: "Department of Gastroenterology, Jiangxi Provincial Key Laboratory of Digestive Diseases, Jiangxi Clinical Research Center for Gastroenterology, Digestive Disease Hospital, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China"
   - family-names: "Jin"
     given-names: "Jiabao"
+    affiliation: "First Clinical Medical College, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China"
   - family-names: "Zhu"
     given-names: "Yaoyang"
+    affiliation: "First Clinical Medical College, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China"
+  - family-names: "Xiong"
+    given-names: "Shixuan"
+    affiliation: "Department of Gastroenterology, Jiangxi Provincial Key Laboratory of Digestive Diseases, Jiangxi Clinical Research Center for Gastroenterology, Digestive Disease Hospital, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China"
+  - family-names: "Yang"
+    given-names: "Junmin"
+    affiliation: "Department of Gastroenterology, Jiangxi Provincial Key Laboratory of Digestive Diseases, Jiangxi Clinical Research Center for Gastroenterology, Digestive Disease Hospital, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China"
   - family-names: "Xia"
     given-names: "Liang"
+    affiliation: "Department of Gastroenterology, Jiangxi Provincial Key Laboratory of Digestive Diseases, Jiangxi Clinical Research Center for Gastroenterology, Digestive Disease Hospital, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China"
   - family-names: "Wan"
     given-names: "Jianhua"
+    affiliation: "Department of Gastroenterology, Jiangxi Provincial Key Laboratory of Digestive Diseases, Jiangxi Clinical Research Center for Gastroenterology, Digestive Disease Hospital, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China"
 keywords:
   - fluid creep
   - medication-carrier fluids
