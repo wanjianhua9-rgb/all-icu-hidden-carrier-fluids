@@ -369,7 +369,7 @@ for k, v in [
     ("Short running title", "Hidden medication-carrier fluids across all critically ill adults"),
     ("Authors", "Yingqing Xie^1,†, MD; Jiabao Jin^2,†, MD; Yaoyang Zhu^2,†, MD; Shixuan Xiong^1, MD; Junmin Yang^1, MD; Liang Xia^1, MD; Jianhua Wan^1,*, MD"),
     ("Institutional addresses", "^1Department of Gastroenterology, Jiangxi Provincial Key Laboratory of Digestive Diseases, Jiangxi Clinical Research Center for Gastroenterology, Digestive Disease Hospital, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China; ^2First Clinical Medical College, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China"),
-    ("Corresponding author", "Jianhua Wan, MD; Email: [corresponding.author@institution.edu]; ORCID: [0000-0000-0000-0000]"),
+    ("Corresponding author", "Jianhua Wan, MD; Email: ndyfy07545@ncu.edu.cn; ORCID: 0009-0009-6587-3770"),
     ("Author notes", "† Yingqing Xie, Jiabao Jin and Yaoyang Zhu contributed equally to this work. * Corresponding author."),
     ("Word counts", f"Structured Abstract: {abs_words} words (limit ≤350 words); Main Text (Background to Conclusions): {main_body_words:,} words"),
     ("Display items", "2 Tables, 4 Main Figures (plus 1 Graphical Abstract and Additional file 1 with 8 Supplementary Tables and 1 Supplementary Figure)"),
@@ -395,7 +395,7 @@ rt.bold = True; rt.font.size = Pt(14.5); rt.font.color.rgb = CC_RGB
 for line in [
     "Authors: Yingqing Xie^1,†, MD; Jiabao Jin^2,†, MD; Yaoyang Zhu^2,†, MD; Shixuan Xiong^1, MD; Junmin Yang^1, MD; Liang Xia^1, MD; Jianhua Wan^1,*, MD",
     "Affiliations: ^1Department of Gastroenterology, Jiangxi Provincial Key Laboratory of Digestive Diseases, Jiangxi Clinical Research Center for Gastroenterology, Digestive Disease Hospital, The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China; ^2First Clinical Medical College, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China. † Equal contribution; * Corresponding author.",
-    "Corresponding author: Jianhua Wan, MD; Email: [corresponding.author@institution.edu]",
+    "Corresponding author: Jianhua Wan, MD; Email: ndyfy07545@ncu.edu.cn; ORCID: 0009-0009-6587-3770",
     f"Article type: Research | Abstract: {abs_words} words | Main text: {main_body_words:,} words | 2 Tables, 4 Figures",
 ]:
     p = doc.add_paragraph(line)
@@ -570,7 +570,7 @@ cl_paras = [
     "Jianhua Wan, MD",
     "Department of Gastroenterology, Digestive Disease Hospital",
     "The First Affiliated Hospital, Jiangxi Medical College, Nanchang University, Nanchang, Jiangxi, China",
-    "[Email: corresponding.author@institution.edu]",
+    "[Email: ndyfy07545@ncu.edu.cn | ORCID: 0009-0009-6587-3770]",
 ]
 for para in cl_paras:
     p = cl.add_paragraph(para)
